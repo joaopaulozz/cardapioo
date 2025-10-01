@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cardápio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="img/menu.png">
+</head>
+
+<body>
+    <section>
+        <h1>Cardápio do Restaurante <i>JpFood 🍳</i></h1>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Prato</th>
+                    <th>Descrição</th>
+                    <th>Preço</th>
+                    <th>Imagem</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Feijoada</td>
+                    <td>Prato típico brasileiro com feijão preto e carnes variadas</td>
+                    <td>R$ 35,00</td>
+                    <td><img src="img/feijoada.webp" title="Feijoadinha" width="100"></td>
+                </tr>
+                <tr>
+                    <td>Lasagna</td>
+                    <td>Massa italiana recheada com carne, queijo e molho de tomate</td>
+                    <td>R$ 42,00</td>
+                    <td><img src="img/lasanha.jpg" title="Lasanha de mãe" width="100"></td>
+                </tr>
+                <tr>
+                    <td>Sushi</td>
+                    <td>Variedade de sushis frescos</td>
+                    <td>R$ 50,00</td>
+                    <td><img src="img/sushi.jpg" title="Bom para encontros" width="100"></td>
+                </tr>
+                <tr>
+                    <td>Churrasco</td>
+                    <td>Carne assada na brasa com acompanhamentos</td>
+                    <td>R$ 55,00</td>
+                    <td><img src="img/churrasco.jpg" title="Truco, Cerveja e Churrasco" width="100"></td>
+                </tr>
+                <tr>
+                    <td>Hambúrguer Artesanal</td>
+                    <td>Pão macio, carne artesanal e queijos variados</td>
+                    <td>R$ 28,00</td>
+                    <td><img src="img/hamburguer.jpeg" title="Podrão" width="100"></td>
+                </tr>
+                <tr>
+                    <td>Pizza Marguerita</td>
+                    <td>Pizza de mussarela, tomate e manjericão</td>
+                    <td>R$ 45,00</td>
+                    <td><img src="img/pizza.jpg" title="Pizza" width="100"></td>
+                </tr>
+                <tr>
+                    <td>Moqueca</td>
+                    <td>Peixe cozido com leite de coco, azeite de dendê e temperos</td>
+                    <td>R$ 48,00</td>
+                    <td><img src="img/moqueca.jpg" title="Me experimenta" width="100"></td>
+                </tr>
+                <tr>
+                    <td>Tacos Mexicanos</td>
+                    <td>Tortilhas de milho recheadas com carne e vegetais</td>
+                    <td>R$ 32,00</td>
+                    <td><img src="img/tacos.webp" title="Tacosss" width="100"></td>
+                </tr>
+                <tr>
+                    <td>Salada Caesar</td>
+                    <td>Alface, frango grelhado, croutons e molho caesar</td>
+                    <td>R$ 25,00</td>
+                    <td><img src="img/salada.webp" title="Saladinha pra toda hora" width="100"></td>
+                </tr>
+                <tr>
+                    <td>Pastel</td>
+                    <td>Massa crocante recheada com carne ou queijo</td>
+                    <td>R$ 12,00</td>
+                    <td><img src="img/pastel.jpg" title="Que Pastelzin gostoso" width="100"></td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4">Taxa de serviço: 10%</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <p>Visite nosso <a href="https://www.instagram.com" target="_blank">Instagram</a> para conhecer mais pratos!</p>
+    </section>
+
+    <!-- Plugin VLibras -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+</body>
+
+</html>

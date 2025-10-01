@@ -1,0 +1,38 @@
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #333;
+  text-align: left;
+  padding: 10px;
+}
+
+thead {
+  background-color: #f2a900; /* cor de destaque para cabeçalho */
+  color: white;
+}
+
+tfoot {
+  background-color: #eee;
+  font-weight: bold;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+h1{
+  text-align: center;
+}
+
+img{
+  border-radius: 10px;
+  transition: transform 0.3s ease; /* tempo e suavidade do efeito */
+}
+
+img:hover{
+  transform: scale(1.5); /* aumenta 50% */
+}
